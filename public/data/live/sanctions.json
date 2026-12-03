@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T02:30:22.785Z",
-  "listDate": "2026-12-02T02:30:11.173Z",
+  "generatedAt": "2026-12-03T07:21:14.944Z",
+  "listDate": "2026-12-03T07:21:13.321Z",
   "countries": [
     {
       "code": "RU",
@@ -38,7 +38,7 @@
       "name": "Iran",
       "longitude": 53.4092,
       "latitude": 33.3488,
-      "count": 3544,
+      "count": 3545,
       "programs": [
         "IRAN",
         "SDGT",
@@ -105,7 +105,7 @@
       "name": "United Arab Emirates",
       "longitude": 54.3703,
       "latitude": 24.193,
-      "count": 785,
+      "count": 786,
       "programs": [
         "IRAQ2",
         "SDGT",
