@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-08T02:00:11.740Z",
-  "listDate": "2026-12-08T02:00:09.562Z",
+  "generatedAt": "2026-12-08T18:26:36.674Z",
+  "listDate": "2026-12-08T18:26:35.899Z",
   "countries": [
     {
       "code": "RU",
       "name": "Russia",
       "longitude": 91.2457,
       "latitude": 59.302,
-      "count": 7115,
+      "count": 7116,
       "programs": [
         "CUBA",
         "SDGT",
@@ -38,7 +38,7 @@
       "name": "Iran",
       "longitude": 53.4092,
       "latitude": 33.3488,
-      "count": 3538,
+      "count": 3563,
       "programs": [
         "IRAN",
         "SDGT",
@@ -69,7 +69,7 @@
       "name": "Mexico",
       "longitude": -103.0479,
       "latitude": 23.8233,
-      "count": 1218,
+      "count": 1217,
       "programs": [
         "CUBA",
         "SDNTK",
@@ -87,7 +87,7 @@
       "name": "China",
       "longitude": 105.7794,
       "latitude": 37.285,
-      "count": 1199,
+      "count": 1200,
       "programs": [
         "SDGT",
         "SDNTK",
@@ -105,7 +105,7 @@
       "name": "United Arab Emirates",
       "longitude": 54.3703,
       "latitude": 24.193,
-      "count": 786,
+      "count": 791,
       "programs": [
         "IRAQ2",
         "SDGT",
@@ -185,7 +185,7 @@
       "name": "Turkey",
       "longitude": 36.5985,
       "latitude": 38.4246,
-      "count": 390,
+      "count": 391,
       "programs": [
         "SDGT",
         "SDNTK",
@@ -376,6 +376,24 @@
       ]
     },
     {
+      "code": "GB",
+      "name": "United Kingdom",
+      "longitude": -3.0844,
+      "latitude": 53.9072,
+      "count": 195,
+      "programs": [
+        "CUBA",
+        "IRAN",
+        "SDGT",
+        "IFSR",
+        "FTO",
+        "IRAQ2",
+        "SDNTK",
+        "NPWMD"
+      ],
+      "samples": []
+    },
+    {
       "code": "MM",
       "name": "Myanmar",
       "longitude": 97.1105,
@@ -404,24 +422,6 @@
           "program": "GLOMAG; BURMA-EO14014"
         }
       ]
-    },
-    {
-      "code": "GB",
-      "name": "United Kingdom",
-      "longitude": -3.0844,
-      "latitude": 53.9072,
-      "count": 186,
-      "programs": [
-        "CUBA",
-        "IRAN",
-        "SDGT",
-        "IFSR",
-        "FTO",
-        "IRAQ2",
-        "SDNTK",
-        "NPWMD"
-      ],
-      "samples": []
     },
     {
       "code": "KH",
