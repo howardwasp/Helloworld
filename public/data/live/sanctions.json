@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T08:11:55.788Z",
-  "listDate": "2026-12-07T08:11:54.970Z",
+  "generatedAt": "2026-12-08T02:00:11.740Z",
+  "listDate": "2026-12-08T02:00:09.562Z",
   "countries": [
     {
       "code": "RU",
@@ -38,7 +38,7 @@
       "name": "Iran",
       "longitude": 53.4092,
       "latitude": 33.3488,
-      "count": 3545,
+      "count": 3538,
       "programs": [
         "IRAN",
         "SDGT",
@@ -69,7 +69,7 @@
       "name": "Mexico",
       "longitude": -103.0479,
       "latitude": 23.8233,
-      "count": 1228,
+      "count": 1218,
       "programs": [
         "CUBA",
         "SDNTK",
@@ -248,24 +248,6 @@
       "samples": []
     },
     {
-      "code": "CO",
-      "name": "Colombia",
-      "longitude": -72.7113,
-      "latitude": 4.5234,
-      "count": 293,
-      "programs": [
-        "SDNT",
-        "SDNTK",
-        "SDGT",
-        "ILLICIT-DRUGS-EO14059",
-        "FTO",
-        "TCO",
-        "VENEZUELA-EO13850",
-        "SUDAN-EO14098"
-      ],
-      "samples": []
-    },
-    {
       "code": "BY",
       "name": "Belarus",
       "longitude": 28.2222,
@@ -326,6 +308,24 @@
           "program": "IRAQ2"
         }
       ]
+    },
+    {
+      "code": "CO",
+      "name": "Colombia",
+      "longitude": -72.7113,
+      "latitude": 4.5234,
+      "count": 259,
+      "programs": [
+        "SDNT",
+        "SDNTK",
+        "SDGT",
+        "ILLICIT-DRUGS-EO14059",
+        "FTO",
+        "TCO",
+        "VENEZUELA-EO13850",
+        "SUDAN-EO14098"
+      ],
+      "samples": []
     },
     {
       "code": "UA",
@@ -592,7 +592,7 @@
       "name": "Sudan",
       "longitude": 29.4003,
       "latitude": 12.9782,
-      "count": 101,
+      "count": 100,
       "programs": [
         "SDGT",
         "DARFUR",
@@ -639,7 +639,7 @@
       "name": "Somalia",
       "longitude": 46.9905,
       "latitude": 6.6502,
-      "count": 87,
+      "count": 86,
       "programs": [
         "SDGT",
         "SOMALIA",
@@ -665,7 +665,7 @@
       "name": "Nicaragua",
       "longitude": -85.0038,
       "latitude": 13.1208,
-      "count": 84,
+      "count": 83,
       "programs": [
         "SDNTK",
         "GLOMAG",
@@ -882,7 +882,7 @@
       "name": "Mali",
       "longitude": -5.7259,
       "latitude": 14.1014,
-      "count": 54,
+      "count": 53,
       "programs": [
         "SDGT",
         "HOSTAGES-EO14078",
