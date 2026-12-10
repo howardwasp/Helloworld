@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T11:22:24.235Z",
-  "listDate": "2026-12-09T11:22:24.221Z",
+  "generatedAt": "2026-12-10T03:01:43.571Z",
+  "listDate": "2026-12-10T03:01:42.068Z",
   "countries": [
     {
       "code": "RU",
@@ -69,7 +69,7 @@
       "name": "Mexico",
       "longitude": -103.0479,
       "latitude": 23.8233,
-      "count": 1217,
+      "count": 1250,
       "programs": [
         "CUBA",
         "SDNTK",
