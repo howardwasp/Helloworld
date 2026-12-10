@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T03:01:43.571Z",
-  "listDate": "2026-12-10T03:01:42.068Z",
+  "generatedAt": "2026-12-10T22:44:19.175Z",
+  "listDate": "2026-12-10T22:44:16.711Z",
   "countries": [
     {
       "code": "RU",
@@ -526,7 +526,7 @@
       "name": "Yemen",
       "longitude": 46.3429,
       "latitude": 15.4308,
-      "count": 140,
+      "count": 142,
       "programs": [
         "SDGT",
         "IRAQ2",
