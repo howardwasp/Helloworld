@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T13:57:21.153Z",
-  "listDate": "2026-12-15T13:56:32.605Z",
+  "generatedAt": "2026-12-16T08:34:39.923Z",
+  "listDate": "2026-12-16T08:34:22.157Z",
   "countries": [
     {
       "code": "RU",
@@ -428,7 +428,7 @@
       "name": "Cambodia",
       "longitude": 105.0396,
       "latitude": 12.6697,
-      "count": 183,
+      "count": 190,
       "programs": [
         "SDGT",
         "GLOMAG",

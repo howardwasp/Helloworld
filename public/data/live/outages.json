@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15T13:57:21.154Z",
+  "generatedAt": "2026-12-16T08:34:39.923Z",
   "events": [
     {
       "id": "ioda-MK-1795665000",
       "title": "Internet outage — Macedonia",
-      "description": "IODA ping-slash24 / median scored 721845. Duration about 466h. Georgia Tech Internet Outage Detection and Analysis.",
+      "description": "IODA ping-slash24 / median scored 750698. Duration about 485h. Georgia Tech Internet Outage Detection and Analysis.",
       "severity": "critical",
       "occurredAt": "2026-11-26T03:50:00.000Z",
       "longitude": 21.644211222464232,
@@ -16,7 +16,7 @@
     {
       "id": "ioda-EG-1796013600",
       "title": "Internet outage — Egypt",
-      "description": "IODA ping-slash24 / median scored 530610. Duration about 369h. Georgia Tech Internet Outage Detection and Analysis.",
+      "description": "IODA ping-slash24 / median scored 557381. Duration about 388h. Georgia Tech Internet Outage Detection and Analysis.",
       "severity": "critical",
       "occurredAt": "2026-11-30T04:40:00.000Z",
       "longitude": 31.432993658536578,
@@ -28,7 +28,7 @@
     {
       "id": "ioda-TN-1796772000",
       "title": "Internet outage — Tunisia",
-      "description": "IODA ping-slash24 / median scored 307877. Duration about 159h. Georgia Tech Internet Outage Detection and Analysis.",
+      "description": "IODA ping-slash24 / median scored 344042. Duration about 177h. Georgia Tech Internet Outage Detection and Analysis.",
       "severity": "critical",
       "occurredAt": "2026-12-08T23:20:00.000Z",
       "longitude": 9.853497104541143,
@@ -50,9 +50,21 @@
       "source": "IODA"
     },
     {
+      "id": "ioda-PY-1796776200",
+      "title": "Internet outage — Paraguay",
+      "description": "IODA ping-slash24 / median scored 95847. Duration about 75h. Georgia Tech Internet Outage Detection and Analysis.",
+      "severity": "critical",
+      "occurredAt": "2026-12-09T00:30:00.000Z",
+      "longitude": -57.55127811850682,
+      "latitude": -23.39964052194815,
+      "country": "Paraguay",
+      "url": "https://ioda.inetintel.cc.gatech.edu/country/PY",
+      "source": "IODA"
+    },
+    {
       "id": "ioda-GL-1795620600",
       "title": "Internet outage — Greenland",
-      "description": "IODA bgp / median scored 64873. Duration about 478h. Georgia Tech Internet Outage Detection and Analysis.",
+      "description": "IODA bgp / median scored 67399. Duration about 497h. Georgia Tech Internet Outage Detection and Analysis.",
       "severity": "critical",
       "occurredAt": "2026-11-25T15:30:00.000Z",
       "longitude": -40.987697633587786,
@@ -62,9 +74,21 @@
       "source": "IODA"
     },
     {
+      "id": "ioda-IL-1796786100",
+      "title": "Internet outage — Israel",
+      "description": "IODA merit-nt / median scored 65728. Duration about 13h. Georgia Tech Internet Outage Detection and Analysis.",
+      "severity": "critical",
+      "occurredAt": "2026-12-09T03:15:00.000Z",
+      "longitude": 35.17742140995139,
+      "latitude": 32.13534794401665,
+      "country": "Israel",
+      "url": "https://ioda.inetintel.cc.gatech.edu/country/IL",
+      "source": "IODA"
+    },
+    {
       "id": "ioda-TZ-1796685600",
       "title": "Internet outage — Tanzania",
-      "description": "IODA bgp / median scored 49872. Duration about 183h. Georgia Tech Internet Outage Detection and Analysis.",
+      "description": "IODA bgp / median scored 54961. Duration about 201h. Georgia Tech Internet Outage Detection and Analysis.",
       "severity": "critical",
       "occurredAt": "2026-12-07T23:20:00.000Z",
       "longitude": 34.3521277678391,
@@ -76,7 +100,7 @@
     {
       "id": "ioda-BW-1796328000",
       "title": "Internet outage — Botswana",
-      "description": "IODA bgp / median scored 29940. Duration about 282h. Georgia Tech Internet Outage Detection and Analysis.",
+      "description": "IODA bgp / median scored 31919. Duration about 301h. Georgia Tech Internet Outage Detection and Analysis.",
       "severity": "critical",
       "occurredAt": "2026-12-03T20:00:00.000Z",
       "longitude": 24.344124174577736,
@@ -86,35 +110,11 @@
       "source": "IODA"
     },
     {
-      "id": "ioda-IL-1796729040",
-      "title": "Internet outage — Israel",
-      "description": "IODA merit-nt / median scored 24052. Duration about 5h. Georgia Tech Internet Outage Detection and Analysis.",
-      "severity": "critical",
-      "occurredAt": "2026-12-08T11:24:00.000Z",
-      "longitude": 35.17742140995139,
-      "latitude": 32.13534794401665,
-      "country": "Israel",
-      "url": "https://ioda.inetintel.cc.gatech.edu/country/IL",
-      "source": "IODA"
-    },
-    {
-      "id": "ioda-sum-PY",
-      "title": "Internet disruption — Paraguay",
-      "description": "IODA country summary: 8 events, overall score 113328203.",
-      "severity": "critical",
-      "occurredAt": "2026-12-15T13:57:21.143Z",
-      "longitude": -57.55127811850682,
-      "latitude": -23.39964052194815,
-      "country": "Paraguay",
-      "url": "https://ioda.inetintel.cc.gatech.edu/country/PY",
-      "source": "IODA"
-    },
-    {
       "id": "ioda-sum-BI",
       "title": "Internet disruption — Burundi",
-      "description": "IODA country summary: 17 events, overall score 15058248.",
+      "description": "IODA country summary: 17 events, overall score 18756387.",
       "severity": "critical",
-      "occurredAt": "2026-12-15T13:57:21.143Z",
+      "occurredAt": "2026-12-16T08:34:39.914Z",
       "longitude": 30.00665802042037,
       "latitude": -3.3021409372458987,
       "country": "Burundi",
@@ -124,9 +124,9 @@
     {
       "id": "ioda-sum-MR",
       "title": "Internet disruption — Mauritania",
-      "description": "IODA country summary: 14 events, overall score 2772113.",
+      "description": "IODA country summary: 15 events, overall score 2775546.",
       "severity": "critical",
-      "occurredAt": "2026-12-15T13:57:21.143Z",
+      "occurredAt": "2026-12-16T08:34:39.914Z",
       "longitude": -12.302864490299749,
       "latitude": 18.77431674477715,
       "country": "Mauritania",
@@ -136,9 +136,9 @@
     {
       "id": "ioda-sum-GE",
       "title": "Internet disruption — Georgia",
-      "description": "IODA country summary: 112 events, overall score 277974.",
+      "description": "IODA country summary: 112 events, overall score 277924.",
       "severity": "critical",
-      "occurredAt": "2026-12-15T13:57:21.143Z",
+      "occurredAt": "2026-12-16T08:34:39.914Z",
       "longitude": 43.511843490686886,
       "latitude": 42.20730156722926,
       "country": "Georgia",
@@ -148,9 +148,9 @@
     {
       "id": "ioda-sum-KP",
       "title": "Internet disruption — North Korea",
-      "description": "IODA country summary: 13 events, overall score 85723.",
+      "description": "IODA country summary: 13 events, overall score 99466.",
       "severity": "critical",
-      "occurredAt": "2026-12-15T13:57:21.143Z",
+      "occurredAt": "2026-12-16T08:34:39.914Z",
       "longitude": 127.25026218553846,
       "latitude": 39.82621523600295,
       "country": "North Korea",
@@ -160,9 +160,9 @@
     {
       "id": "ioda-sum-ER",
       "title": "Internet disruption — Eritrea",
-      "description": "IODA country summary: 13 events, overall score 84081.",
+      "description": "IODA country summary: 13 events, overall score 96908.",
       "severity": "critical",
-      "occurredAt": "2026-12-15T13:57:21.143Z",
+      "occurredAt": "2026-12-16T08:34:39.914Z",
       "longitude": 39.70532816282493,
       "latitude": 14.722757483692112,
       "country": "Eritrea",
@@ -172,9 +172,9 @@
     {
       "id": "ioda-sum-GW",
       "title": "Internet disruption — Guinea-Bissau",
-      "description": "IODA country summary: 14 events, overall score 74362.",
+      "description": "IODA country summary: 14 events, overall score 85741.",
       "severity": "critical",
-      "occurredAt": "2026-12-15T13:57:21.143Z",
+      "occurredAt": "2026-12-16T08:34:39.914Z",
       "longitude": -15.132679748314887,
       "latitude": 11.956453965701424,
       "country": "Guinea-Bissau",
@@ -184,9 +184,9 @@
     {
       "id": "ioda-sum-CF",
       "title": "Internet disruption — Central African Republic",
-      "description": "IODA country summary: 14 events, overall score 48788.",
+      "description": "IODA country summary: 14 events, overall score 56253.",
       "severity": "critical",
-      "occurredAt": "2026-12-15T13:57:21.143Z",
+      "occurredAt": "2026-12-16T08:34:39.914Z",
       "longitude": 20.593699585212953,
       "latitude": 6.311624207071221,
       "country": "Central African Republic",
@@ -196,9 +196,9 @@
     {
       "id": "ioda-sum-VU",
       "title": "Internet disruption — Vanuatu",
-      "description": "IODA country summary: 12 events, overall score 46230.",
+      "description": "IODA country summary: 13 events, overall score 53534.",
       "severity": "critical",
-      "occurredAt": "2026-12-15T13:57:21.143Z",
+      "occurredAt": "2026-12-16T08:34:39.914Z",
       "longitude": 166.90851701619377,
       "latitude": -15.329425754459807,
       "country": "Vanuatu",
@@ -208,9 +208,9 @@
     {
       "id": "ioda-sum-SB",
       "title": "Internet disruption — Solomon Islands",
-      "description": "IODA country summary: 13 events, overall score 43952.",
+      "description": "IODA country summary: 14 events, overall score 51115.",
       "severity": "critical",
-      "occurredAt": "2026-12-15T13:57:21.143Z",
+      "occurredAt": "2026-12-16T08:34:39.914Z",
       "longitude": 159.067918939448,
       "latitude": -7.883316949091466,
       "country": "Solomon Islands",
@@ -218,23 +218,11 @@
       "source": "IODA"
     },
     {
-      "id": "ioda-sum-SS",
-      "title": "Internet disruption — South Sudan",
-      "description": "IODA country summary: 13 events, overall score 39748.",
-      "severity": "critical",
-      "occurredAt": "2026-12-15T13:57:21.143Z",
-      "longitude": 30.080598545416816,
-      "latitude": 8.082362860665098,
-      "country": "South Sudan",
-      "url": "https://ioda.inetintel.cc.gatech.edu/country/SS",
-      "source": "IODA"
-    },
-    {
       "id": "ioda-sum-TL",
       "title": "Internet disruption — Timor-Leste",
-      "description": "IODA country summary: 13 events, overall score 39748.",
+      "description": "IODA country summary: 14 events, overall score 46225.",
       "severity": "critical",
-      "occurredAt": "2026-12-15T13:57:21.143Z",
+      "occurredAt": "2026-12-16T08:34:39.914Z",
       "longitude": 125.99922940481045,
       "latitude": -8.730810438678208,
       "country": "Timor-Leste",
@@ -242,11 +230,23 @@
       "source": "IODA"
     },
     {
+      "id": "ioda-sum-SS",
+      "title": "Internet disruption — South Sudan",
+      "description": "IODA country summary: 14 events, overall score 46225.",
+      "severity": "critical",
+      "occurredAt": "2026-12-16T08:34:39.914Z",
+      "longitude": 30.080598545416816,
+      "latitude": 8.082362860665098,
+      "country": "South Sudan",
+      "url": "https://ioda.inetintel.cc.gatech.edu/country/SS",
+      "source": "IODA"
+    },
+    {
       "id": "ioda-sum-TD",
       "title": "Internet disruption — Chad",
-      "description": "IODA country summary: 14 events, overall score 39049.",
+      "description": "IODA country summary: 15 events, overall score 44592.",
       "severity": "critical",
-      "occurredAt": "2026-12-15T13:57:21.143Z",
+      "occurredAt": "2026-12-16T08:34:39.914Z",
       "longitude": 17.89306371415596,
       "latitude": 12.880213095401869,
       "country": "Chad",
@@ -256,9 +256,9 @@
     {
       "id": "ioda-sum-GQ",
       "title": "Internet disruption — Equatorial Guinea",
-      "description": "IODA country summary: 13 events, overall score 38016.",
+      "description": "IODA country summary: 13 events, overall score 43847.",
       "severity": "critical",
-      "occurredAt": "2026-12-15T13:57:21.143Z",
+      "occurredAt": "2026-12-16T08:34:39.914Z",
       "longitude": 10.139912007971114,
       "latitude": 1.4735839230705163,
       "country": "Equatorial Guinea",
@@ -268,13 +268,25 @@
     {
       "id": "ioda-sum-GN",
       "title": "Internet disruption — Guinea",
-      "description": "IODA country summary: 14 events, overall score 29745.",
+      "description": "IODA country summary: 14 events, overall score 34296.",
       "severity": "critical",
-      "occurredAt": "2026-12-15T13:57:21.143Z",
+      "occurredAt": "2026-12-16T08:34:39.914Z",
       "longitude": -10.945194269947631,
       "latitude": 10.387419303033806,
       "country": "Guinea",
       "url": "https://ioda.inetintel.cc.gatech.edu/country/GN",
+      "source": "IODA"
+    },
+    {
+      "id": "ioda-sum-TM",
+      "title": "Internet disruption — Turkmenistan",
+      "description": "IODA country summary: 13 events, overall score 32953.",
+      "severity": "critical",
+      "occurredAt": "2026-12-16T08:34:39.914Z",
+      "longitude": 58.56926997718098,
+      "latitude": 39.28376404666889,
+      "country": "Turkmenistan",
+      "url": "https://ioda.inetintel.cc.gatech.edu/country/TM",
       "source": "IODA"
     }
   ]
