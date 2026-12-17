@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T13:05:31.325Z",
-  "listDate": "2026-12-17T13:05:31.316Z",
+  "generatedAt": "2026-12-17T22:05:58.393Z",
+  "listDate": "2026-12-17T22:05:58.385Z",
   "countries": [
     {
       "code": "RU",
@@ -154,7 +154,7 @@
       "name": "Venezuela",
       "longitude": -66.9188,
       "latitude": 7.2356,
-      "count": 483,
+      "count": 482,
       "programs": [
         "SDGT",
         "SDNTK",

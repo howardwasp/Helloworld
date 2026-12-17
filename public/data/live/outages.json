@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-17T13:05:31.326Z",
+  "generatedAt": "2026-12-17T22:05:58.393Z",
   "events": [
     {
       "id": "ioda-EG-1796013600",
       "title": "Internet outage — Egypt",
-      "description": "IODA ping-slash24 / median scored 598472. Duration about 417h. Georgia Tech Internet Outage Detection and Analysis.",
+      "description": "IODA ping-slash24 / median scored 611404. Duration about 426h. Georgia Tech Internet Outage Detection and Analysis.",
       "severity": "critical",
       "occurredAt": "2026-11-30T04:40:00.000Z",
       "longitude": 31.432993658536578,
@@ -16,7 +16,7 @@
     {
       "id": "ioda-TN-1796772000",
       "title": "Internet outage — Tunisia",
-      "description": "IODA ping-slash24 / median scored 399553. Duration about 206h. Georgia Tech Internet Outage Detection and Analysis.",
+      "description": "IODA ping-slash24 / median scored 417023. Duration about 215h. Georgia Tech Internet Outage Detection and Analysis.",
       "severity": "critical",
       "occurredAt": "2026-12-08T23:20:00.000Z",
       "longitude": 9.853497104541143,
@@ -28,7 +28,7 @@
     {
       "id": "ioda-GE-1797441780",
       "title": "Internet outage — Georgia",
-      "description": "IODA merit-nt / median scored 104456. Duration about 20h. Georgia Tech Internet Outage Detection and Analysis.",
+      "description": "IODA merit-nt / median scored 151976. Duration about 29h. Georgia Tech Internet Outage Detection and Analysis.",
       "severity": "critical",
       "occurredAt": "2026-12-16T17:23:00.000Z",
       "longitude": 43.511843490686886,
@@ -50,6 +50,18 @@
       "source": "IODA"
     },
     {
+      "id": "ioda-IL-1796940240",
+      "title": "Internet outage — Israel",
+      "description": "IODA merit-nt / median scored 70322. Duration about 15h. Georgia Tech Internet Outage Detection and Analysis.",
+      "severity": "critical",
+      "occurredAt": "2026-12-10T22:04:00.000Z",
+      "longitude": 35.17742140995139,
+      "latitude": 32.13534794401665,
+      "country": "Israel",
+      "url": "https://ioda.inetintel.cc.gatech.edu/country/IL",
+      "source": "IODA"
+    },
+    {
       "id": "ioda-KP-1796878200",
       "title": "Internet outage — North Korea",
       "description": "IODA bgp / median scored 66955. Duration about 82h. Georgia Tech Internet Outage Detection and Analysis.",
@@ -64,7 +76,7 @@
     {
       "id": "ioda-TZ-1796685600",
       "title": "Internet outage — Tanzania",
-      "description": "IODA bgp / median scored 62771. Duration about 230h. Georgia Tech Internet Outage Detection and Analysis.",
+      "description": "IODA bgp / median scored 65229. Duration about 239h. Georgia Tech Internet Outage Detection and Analysis.",
       "severity": "critical",
       "occurredAt": "2026-12-07T23:20:00.000Z",
       "longitude": 34.3521277678391,
@@ -112,7 +124,7 @@
     {
       "id": "ioda-BW-1796328000",
       "title": "Internet outage — Botswana",
-      "description": "IODA bgp / median scored 34956. Duration about 329h. Georgia Tech Internet Outage Detection and Analysis.",
+      "description": "IODA bgp / median scored 35912. Duration about 338h. Georgia Tech Internet Outage Detection and Analysis.",
       "severity": "critical",
       "occurredAt": "2026-12-03T20:00:00.000Z",
       "longitude": 24.344124174577736,
@@ -191,18 +203,6 @@
       "latitude": 12.880213095401869,
       "country": "Chad",
       "url": "https://ioda.inetintel.cc.gatech.edu/country/TD",
-      "source": "IODA"
-    },
-    {
-      "id": "ioda-IL-1796902800",
-      "title": "Internet outage — Israel",
-      "description": "IODA merit-nt / median scored 23176. Duration about 5h. Georgia Tech Internet Outage Detection and Analysis.",
-      "severity": "critical",
-      "occurredAt": "2026-12-10T11:40:00.000Z",
-      "longitude": 35.17742140995139,
-      "latitude": 32.13534794401665,
-      "country": "Israel",
-      "url": "https://ioda.inetintel.cc.gatech.edu/country/IL",
       "source": "IODA"
     },
     {
@@ -352,7 +352,7 @@
     {
       "id": "ioda-BR-1796976000",
       "title": "Internet outage — Brazil",
-      "description": "IODA bgp / median scored 9548. Duration about 149h. Georgia Tech Internet Outage Detection and Analysis.",
+      "description": "IODA bgp / median scored 10124. Duration about 158h. Georgia Tech Internet Outage Detection and Analysis.",
       "severity": "high",
       "occurredAt": "2026-12-11T08:00:00.000Z",
       "longitude": -56.94376815773811,
@@ -388,9 +388,9 @@
     {
       "id": "ioda-sum-DE",
       "title": "Internet disruption — Germany",
-      "description": "IODA country summary: 36 events, overall score 35464.",
+      "description": "IODA country summary: 35 events, overall score 34645.",
       "severity": "critical",
-      "occurredAt": "2026-12-17T13:05:20.478Z",
+      "occurredAt": "2026-12-17T22:05:48.326Z",
       "longitude": 10.6309759185634,
       "latitude": 50.99677645991831,
       "country": "Germany",
