@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T12:45:42.694Z",
-  "listDate": "2026-12-18T12:45:42.675Z",
+  "generatedAt": "2026-12-18T21:59:08.538Z",
+  "listDate": "2026-12-18T21:59:08.529Z",
   "countries": [
     {
       "code": "RU",
       "name": "Russia",
       "longitude": 91.2457,
       "latitude": 59.302,
-      "count": 7116,
+      "count": 7117,
       "programs": [
         "CUBA",
         "SDGT",
@@ -38,7 +38,7 @@
       "name": "Iran",
       "longitude": 53.4092,
       "latitude": 33.3488,
-      "count": 3563,
+      "count": 3565,
       "programs": [
         "IRAN",
         "SDGT",
@@ -87,7 +87,7 @@
       "name": "China",
       "longitude": 105.7794,
       "latitude": 37.285,
-      "count": 1200,
+      "count": 1201,
       "programs": [
         "SDGT",
         "SDNTK",
@@ -185,7 +185,7 @@
       "name": "Turkey",
       "longitude": 36.5985,
       "latitude": 38.4246,
-      "count": 391,
+      "count": 396,
       "programs": [
         "SDGT",
         "SDNTK",
@@ -332,7 +332,7 @@
       "name": "Ukraine",
       "longitude": 30.6398,
       "latitude": 48.4264,
-      "count": 241,
+      "count": 242,
       "programs": [
         "BELARUS",
         "UKRAINE-EO13660",
@@ -350,7 +350,7 @@
       "name": "Cuba",
       "longitude": -79.6713,
       "latitude": 21.6871,
-      "count": 203,
+      "count": 218,
       "programs": [
         "CUBA",
         "CUBA-EO14404",
@@ -380,16 +380,16 @@
       "name": "United Kingdom",
       "longitude": -3.0844,
       "latitude": 53.9072,
-      "count": 195,
+      "count": 199,
       "programs": [
         "CUBA",
+        "CUBA-EO14404",
         "IRAN",
         "SDGT",
         "IFSR",
         "FTO",
         "IRAQ2",
-        "SDNTK",
-        "NPWMD"
+        "SDNTK"
       ],
       "samples": []
     },
@@ -442,7 +442,7 @@
       "name": "India",
       "longitude": 83.4864,
       "latitude": 23.9339,
-      "count": 175,
+      "count": 180,
       "programs": [
         "SDGT",
         "SDNTK",
@@ -460,7 +460,7 @@
       "name": "Pakistan",
       "longitude": 69.3144,
       "latitude": 30.718,
-      "count": 171,
+      "count": 172,
       "programs": [
         "SDGT",
         "FTO",
@@ -574,7 +574,7 @@
       "name": "Panama",
       "longitude": -80.3753,
       "latitude": 8.4924,
-      "count": 115,
+      "count": 116,
       "programs": [
         "CUBA",
         "SDNTK",
