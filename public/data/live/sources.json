@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:05:34.614Z",
+  "generatedAt": "2026-12-19T21:18:30.751Z",
   "sources": [
     {
       "id": "natural",
@@ -13,7 +13,7 @@
       "provider": "National Weather Service",
       "url": "https://api.weather.gov/alerts/active",
       "license": "U.S. public domain",
-      "count": 386
+      "count": 420
     },
     {
       "id": "storms",
