@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-26T05:53:31.878Z",
+  "generatedAt": "2026-12-26T13:03:05.449Z",
   "sources": [
     {
       "id": "natural",
       "provider": "USGS Earthquake Hazards Program",
       "url": "https://earthquake.usgs.gov/fdsnws/event/1/",
       "license": "U.S. public domain",
-      "count": 88
+      "count": 89
     },
     {
       "id": "weather",
       "provider": "National Weather Service",
       "url": "https://api.weather.gov/alerts/active",
       "license": "U.S. public domain",
-      "count": 336
+      "count": 338
     },
     {
       "id": "storms",
